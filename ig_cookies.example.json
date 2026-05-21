@@ -1,0 +1,10 @@
+[
+  {
+    "name": "sessionid",
+    "value": "paste_real_value_here",
+    "domain": ".instagram.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true
+  }
+]

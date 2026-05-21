@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+ig_cookies.json
+tw_cookies.json
+input.txt
+output.txt
+twitter_output.txt
+venv/
